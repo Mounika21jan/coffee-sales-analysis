@@ -1,0 +1,117 @@
+# ☕ Coffee Sales Analysis Project
+
+## 📌 Project Overview
+This project focuses on analyzing coffee sales data collected from a vending machine.  
+The main objective is to understand customer purchasing behavior, identify popular coffee products, analyze sales trends over time, and extract meaningful business insights that can help in inventory planning and decision-making.
+
+This project is part of my **internship work** and represents my **third project** in the internship series.
+
+---
+
+## 🎯 Objectives
+- Analyze coffee sales data using Python
+- Understand customer preferences for different coffee types
+- Identify peak sales hours and popular days
+- Compare payment methods (cash vs card)
+- Provide data-driven business insights
+
+---
+
+## 🛠 Tools & Technologies Used
+- **Python**
+- **VS Code**
+- **Jupyter Notebook**
+- **Pandas** – data manipulation
+- **NumPy** – numerical operations
+- **Matplotlib & Seaborn** – data visualization
+
+---
+
+## 📂 Project Structure
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+## 📊 Dataset Description
+The dataset contains transaction-level data from a coffee vending machine.
+
+### Columns:
+- `date` – Date of transaction
+- `datetime` – Exact date and time of purchase
+- `cash_type` – Payment method (cash or card)
+- `card` – Card identifier (null for cash users)
+- `money` – Amount paid
+- `coffee_name` – Type of coffee purchased
+
+---
+
+## 🔍 Steps Performed in the Project
+
+### 1. Data Loading
+- Loaded the dataset using Pandas.
+- Verified successful loading by inspecting the first few rows.
+
+### 2. Data Understanding & Cleaning
+- Checked data types and missing values.
+- Verified that missing values in the `card` column correspond only to cash payments.
+- Ensured there were no duplicate records.
+
+### 3. Feature Engineering
+- Extracted time-based features such as:
+  - Hour of purchase
+  - Day of the week
+  - Month of transaction
+
+### 4. Exploratory Data Analysis (EDA)
+- Identified most popular coffee types.
+- Analyzed payment method distribution.
+- Studied hourly, daily, and monthly sales trends.
+- Visualized revenue contribution by each coffee type.
+
+---
+
+## 📈 Key Insights
+- **Americano with Milk** and **Latte** are the most popular coffee types.
+- Most transactions are made using **card payments**.
+- Sales peak during **morning and evening hours**.
+- Certain coffee types are more popular at specific times of the day.
+- These insights can help in optimizing stock levels and restocking schedules.
+
+---
+
+## 📌 Conclusion
+This project demonstrates the complete data analysis workflow starting from raw data to actionable business insights.  
+It highlights my ability to work with real-world datasets, perform exploratory data analysis, and communicate findings clearly using visualizations.
+
+---
+
+## 🚀 Future Enhancements
+- Add basic machine learning for sales prediction (optional)
+- Build an interactive dashboard
+- Integrate SQL-based analysis
+
+---
+
+## 👤 Author
+**Internship Project – Coffee Sales Analysis**  
